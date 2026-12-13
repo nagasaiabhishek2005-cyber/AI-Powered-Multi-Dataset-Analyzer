@@ -1,0 +1,9 @@
+MULTI DATASET ANALYSIS REPORT
+========================================
+
+Dataset: car_sales_analysis_dataset.csv
+Rows: 15
+Columns: 8
+Missing Values: 0
+Duplicate Rows: 0
+----------------------------------------
